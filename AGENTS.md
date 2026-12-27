@@ -4,7 +4,7 @@ Platform for car enthusiasts. Track vehicles, log fuel/maintenance, write ride s
 
 ## Stack
 
-Ruby 4.0, Rails 8.2, SQLite 3, Hotwire (Turbo + Stimulus), vanilla CSS/JS, Importmap, Propshaft, Solid Trifecta (Queue/Cable/Cache), Kamal.
+Ruby 4.1, Rails 8.2, SQLite 3, Hotwire (Turbo + Stimulus), vanilla CSS/JS, Importmap, Propshaft, Solid Trifecta (Queue/Cable/Cache), Kamal.
 
 ## Commands
 
